@@ -1,5 +1,7 @@
 # AgeWise — Smart Age Calculator
 
+[![Netlify Status](https://api.netlify.com/api/v1/badges/78cb4b11-d6c7-4537-91a6-24e7f8d73467/deploy-status)](https://app.netlify.com/projects/agewise-cal/deploys)
+
 A polished, portfolio-ready age calculator built with Next.js 15 (App Router), TypeScript, Tailwind CSS, and Framer Motion — wrapped in a cosmic dark aesthetic.
 
 ## Features
